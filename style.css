@@ -1,0 +1,36 @@
+body {
+  text-align: center;
+  background-color: #70c5ce;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 20px;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+
+canvas {
+  border: 2px solid #000;
+  background-color: #fff;
+  display: block;
+  margin: 20px auto;
+}
+
+p {
+  font-size: 20px;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+
+#restartBtn {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 8px;
+}
